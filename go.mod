@@ -5,8 +5,8 @@ go 1.27.1
 require (
 	github.com/gogpu/gg v0.52.7
 	github.com/gogpu/gogpu v0.54.1
-	github.com/gogpu/gpucontext v0.32.0
-	github.com/gogpu/gputypes v0.9.1
+	github.com/gogpu/gpucontext v0.32.1
+	github.com/gogpu/gputypes v0.9.2
 	github.com/gogpu/wgpu v0.34.15
 	github.com/google/go-cmp v0.7.0
 	github.com/jbunds/progress v1.0.18
