@@ -1,14 +1,11 @@
 name: deploy coverage report to Pages
 on:
-  push:
-    branches: [ main ]
-    paths:
-      - '**/*.go'
-  pull_request:
-    branches: [ main ]
-    paths:
-      - '**/*.go'
   workflow_dispatch: # allows this workflow to be manually triggered from the UI
+  push:
+    branches: [main]
+    paths:
+      - '**/*.go'
+      - '.github/workflows/pages.yml'
 
 jobs:
   deploy-coverage-report:

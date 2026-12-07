@@ -3,18 +3,19 @@
 name: Go test
 
 on:
-  push:
-    branches: [ main ]
-    paths:
-      - '**/*.go'
-  pull_request:
-    branches: [ main ]
-    paths:
-      - '**/*.go'
   workflow_dispatch: # allows this workflow to be manually triggered from the UI
+  push:
+    branches: [main]
+    paths:
+      - '**/*.go'
+      - '**/go.mod'
+      - '**/go.sum'
+      - '.github/workflows/go-test.yml'
 
-permissions:      # https://docs.github.com/actions/reference/workflows-and-actions/workflow-syntax#permissions
-  contents: write # https://docs.github.com/rest/authentication/permissions-required-for-github-apps?apiVersion=2026-03-10#repository-permissions-for-contents
+# https://docs.github.com/actions/reference/workflows-and-actions/workflow-syntax#permissions
+# https://docs.github.com/rest/authentication/permissions-required-for-github-apps#repository-permissions-for-contents
+permissions:
+  contents: write # required by jbunds/coverage to push coverage git notes
 
 jobs:
   test:
