@@ -1,6 +1,6 @@
 module github.com/jbunds/fractal
 
-go 1.27.1
+go 1.27.4
 
 require (
 	github.com/gogpu/gg v0.52.7
