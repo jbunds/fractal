@@ -435,7 +435,7 @@ func (r *renderer) init(app app, theme string) {
 		panic(err)
 	}
 
-	r.gpu.device = app.DeviceProvider().Device()
+	r.gpu.device = wgpu.DeviceFromHandle(app.GPUContextProvider().Device())
 
 	r.state.paletteColors,
 	r.gpu.paletteTex,
