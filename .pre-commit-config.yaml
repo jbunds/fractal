@@ -5,14 +5,17 @@ repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev:  v6.0.0
     hooks:
-      - id:    check-yaml                             # https://github.com/pre-commit/pre-commit-hooks#check-yaml
-        files: \.ya?ml$
-  - repo: https://github.com/mpalmer/action-validator # https://github.com/mpalmer/action-validator#using-pre-commit
-    rev:  v0.9.0
+      - id: check-yaml # https://github.com/pre-commit/pre-commit-hooks#check-yaml
+  - repo: local
     hooks:
-      - id: action-validator
-  - repo: https://github.com/golangci/golangci-lint   # https://github.com/golangci/golangci-lint/blob/main/.pre-commit-hooks.yaml
-    rev:  v2.15.0
+      - id:       arbitre
+        name:     arbitre
+        entry:    arbitre
+        language: system
+        types:    [yaml]
+        exclude:  ^\.(?:pre-commit-config|golangci|github/arbitre)\.ya?ml$
+  - repo: https://github.com/golangci/golangci-lint # https://github.com/golangci/golangci-lint/blob/main/.pre-commit-hooks.yaml
+    rev:  v2.16.0
     hooks:
       - id:             golangci-lint
         name:           golangci-lint
