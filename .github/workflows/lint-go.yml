@@ -9,7 +9,7 @@ on:
       - 'go.mod'
       - 'go.sum'
       - '.golangci.yml'
-      - '.github/workflows/go-lint.yml'
+      - '.github/workflows/lint-go.yml'
   push:
     branches: [main]
     paths:    *go_files

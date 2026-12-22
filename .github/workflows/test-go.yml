@@ -10,7 +10,7 @@ on:
       - '**/*.go'
       - '**/go.mod'
       - '**/go.sum'
-      - '.github/workflows/go-test.yml'
+      - '.github/workflows/test-go.yml'
 
 # https://docs.github.com/actions/reference/workflows-and-actions/workflow-syntax#permissions
 # https://docs.github.com/rest/authentication/permissions-required-for-github-apps#repository-permissions-for-contents
