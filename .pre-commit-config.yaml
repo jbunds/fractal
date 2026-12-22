@@ -6,14 +6,14 @@ repos:
     rev:  v6.0.0
     hooks:
       - id: check-yaml # https://github.com/pre-commit/pre-commit-hooks#check-yaml
-#  - repo: local
-#    hooks:
-#      - id:       arbitre
-#        name:     arbitre
-#        entry:    arbitre
-#        language: system
-#        types:    [yaml]
-#        exclude:  ^\.(?:pre-commit-config|golangci|github/arbitre)\.ya?ml$
+  - repo: local
+    hooks:
+      - id:       arbitre
+        name:     arbitre
+        entry:    arbitre
+        language: system
+        types:    [yaml]
+        exclude:  ^\.(?:pre-commit-config|golangci|github/arbitre)\.ya?ml$
   - repo: https://github.com/golangci/golangci-lint # https://github.com/golangci/golangci-lint/blob/main/.pre-commit-hooks.yaml
     rev:  v2.16.0
     hooks:
