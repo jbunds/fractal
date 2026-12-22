@@ -1,4 +1,4 @@
-name: Go test # https://docs.github.com/actions/automating-builds-and-tests/building-and-testing-go
+name: Go test
 
 on:
   workflow_dispatch:
@@ -6,8 +6,8 @@ on:
     branches: [main]
     paths:    &go_paths
       - '**/*.go'
-      - '**/go.mod'
-      - '**/go.sum'
+      - 'go.mod'
+      - 'go.sum'
       - '.github/workflows/test-go.yml'
   push:
     branches: [main]
